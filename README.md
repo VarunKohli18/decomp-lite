@@ -146,3 +146,15 @@ repos:
 - The LLM only ever sees the stripped binary: the function's real name is never shown.
 - Without Docker, on x86-64 Linux: install `gcc g++ binutils openjdk-21-jdk-headless`, run `pip install -e .` and `bash scripts/install_ghidra.sh`. Ghidra is only needed for `input: pseudoc`.
 - Tests: `python3 -m pytest tests -q`.
+
+## Citation
+
+@misc{kohli2026sokllmsreliablesource,
+      title={SoK: Are LLMs Reliable at Source Code Recovery? A Taxonomy and Empirical Evaluation}, 
+      author={Varun Kohli and Lee Bing Cheng and Nur Hazim Ghazali and Gao Yuze and Daryl Poon and Dinil Mon Divakaran},
+      year={2026},
+      eprint={2610.11556},
+      archivePrefix={arXiv},
+      primaryClass={cs.CR},
+      url={https://arxiv.org/abs/2610.11556}, 
+}
