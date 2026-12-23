@@ -1,6 +1,6 @@
 # decomp-lite
 
-A playground for **LLM-assisted decompilation with configurable pipelines**.
+A playground for **LLM-assisted decompilation with configurable pipelines**, a lightweight research field inspired by our paper "SoK: Are LLMs Reliable at Source Code Recovery? A Taxonomy and Empirical Evaluation", which has been accepted at IEEE SaTML 2027.
 
 - **Pipelines are recipes you write**, not code: `input`, `recovery`, `reviewers`, `feedback`, `iterations`. The simplest one is a single LLM call.
 - **Two inputs**: assembly (`objdump`) and pseudo-C (Ghidra), or both.
