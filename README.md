@@ -149,6 +149,7 @@ repos:
 
 ## Citation
 
+```
 @misc{kohli2026sokllmsreliablesource,
       title={SoK: Are LLMs Reliable at Source Code Recovery? A Taxonomy and Empirical Evaluation}, 
       author={Varun Kohli and Lee Bing Cheng and Nur Hazim Ghazali and Gao Yuze and Daryl Poon and Dinil Mon Divakaran},
@@ -158,3 +159,4 @@ repos:
       primaryClass={cs.CR},
       url={https://arxiv.org/abs/2610.11556}, 
 }
+```
